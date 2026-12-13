@@ -3,3 +3,4 @@ dist/
 *.zip
 tests/zipbody.inc
 tests/zip_test
+push_log.txt
