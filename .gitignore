@@ -1,0 +1,5 @@
+dist/
+*.exe
+*.zip
+tests/zipbody.inc
+tests/zip_test
